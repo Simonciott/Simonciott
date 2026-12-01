@@ -27,13 +27,11 @@ gantt
     section C++
         Learning programs: clp, 2021-02, 1M
         Computational programs: cp, after clp, 3M
-        Discovery of SFML: milestone, sfml, 2021-10-29, 0d
         SFML learning program: 2021-11-01, 3d
         SFML game: sfmlg1, 2022-01, 20w
         SFML network learning: 2022-07, 2w
         SFML game: sfmlg2, 2022-10-15, 40d
         SFML program: 2023-06, 2d
-        Assembly language liking: milestone, 2025-01-20, 0d
         Gigibox: 2025-01-06, 2025-03-15
         "Hollywood" game engine: 2025-08-21, 2025-09-21
     section Game Maker
@@ -53,9 +51,9 @@ gantt
         Tomodachi Life attribute editor programs: 2025-11-05, 5d
     section Rust
         Learning: rsl, 2026-02-06, 2026-04-22
-        Dynasta: rsp, 2026-02-13, 2026-10-09
+        Dynasta: rsp, 2026-02-13, 2026-12-01
     section Zig
-        Learning: active, zigl, 2026-09-23, 2026-10-09
+        Learning: zigl, 2026-09-23, 2026-12-01
 ```
 <p align="center">(This is not a complete teardown of my experiences but a superficial explaination of them)</p>
 
